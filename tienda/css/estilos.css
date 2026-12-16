@@ -1,0 +1,51 @@
+﻿body {
+    font-family: Georgia, 'Times New Roman', serif;
+    margin: 0;
+    background: #f5eddf;
+    color: #2e2925;
+}
+
+header {
+    background: #174565;
+    color: white;
+    padding: 35px;
+    text-align: center;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+article {
+    background: #fffaf0;
+    border-top: 4px solid #c39b57;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+.mito {
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+article p {
+    color: #8a4d18;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+footer {
+    background: #2e2925;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
